@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Business Mindset — Finance & Wealth insights. Investing strategies, money principles, and the mindset shifts that build lasting wealth.">
+  <title>Business Mindset — Finance & Wealth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Inject API URL before scripts load -->
+  <script>window.ENV = { API_URL: 'http://localhost:3000/api' };</script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo"><span>Business</span> Mindset</a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="admin.html" class="btn-admin">Admin</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Finance · Wealth · Growth</div>
+      <h1>Think.<br><em>Grow.</em><br>Dominate.</h1>
+      <p class="hero-desc">Practical finance wisdom and wealth-building strategies for people serious about changing their financial future.</p>
+      <div class="hero-cta">
+        <a href="#articles" class="btn-primary">Read Articles</a>
+        <a href="https://youtube.com/@plotwise-th" target="_blank" rel="noopener" class="btn-outline">▶ Watch Shorts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">Investing Mindset</span>
+      <span class="ticker-item">Wealth Building</span>
+      <span class="ticker-item">Financial Freedom</span>
+      <span class="ticker-item">Stock Market</span>
+      <span class="ticker-item">Passive Income</span>
+      <span class="ticker-item">Business Strategy</span>
+      <span class="ticker-item">Money Principles</span>
+      <span class="ticker-item">Compound Growth</span>
+      <!-- duplicate for seamless loop -->
+      <span class="ticker-item">Investing Mindset</span>
+      <span class="ticker-item">Wealth Building</span>
+      <span class="ticker-item">Financial Freedom</span>
+      <span class="ticker-item">Stock Market</span>
+      <span class="ticker-item">Passive Income</span>
+      <span class="ticker-item">Business Strategy</span>
+      <span class="ticker-item">Money Principles</span>
+      <span class="ticker-item">Compound Growth</span>
+    </div>
+  </div>
+
+  <!-- ARTICLES -->
+  <section id="articles">
+    <div class="section-label">Latest Articles</div>
+    <h2 class="section-title">Finance & Wealth<br>Insights</h2>
+    <p class="section-sub">No fluff, no generic advice — just actionable strategies that actually move the needle.</p>
+
+    <div class="topics" id="topicsBar">
+      <button class="topic-btn active" data-filter="all">All</button>
+      <button class="topic-btn" data-filter="Investing">Investing</button>
+      <button class="topic-btn" data-filter="Mindset">Mindset</button>
+      <button class="topic-btn" data-filter="Passive Income">Passive Income</button>
+      <button class="topic-btn" data-filter="Business">Business</button>
+      <button class="topic-btn" data-filter="Stocks">Stocks</button>
+    </div>
+
+    <div class="articles-grid" id="articlesGrid"></div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter-inner">
+      <span class="newsletter-icon" aria-hidden="true">📈</span>
+      <div class="section-label" style="text-align:center">Stay Sharp</div>
+      <h2 class="section-title" style="text-align:center">Get Weekly Wealth<br>Insights Free</h2>
+      <p style="color:var(--muted);font-size:15px;margin-top:12px;">No spam. No fluff. Just one actionable finance insight every week.</p>
+      <div class="newsletter-form">
+        <input type="email" id="nlEmail" class="newsletter-input" placeholder="your@email.com" aria-label="Email address">
+        <button id="nlBtn" class="newsletter-btn">Subscribe</button>
+      </div>
+      <p class="newsletter-note">Join hundreds of readers building smarter money habits.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Let's Connect</h2>
+    <p class="section-sub">Topic suggestion, collaboration idea, or just want to reach out?</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>We'd love to hear from you.</h3>
+        <p>Whether you have a question, want to suggest an article idea, or are interested in collaborating — drop a message.</p>
+        <div class="contact-links">
+          <a href="https://youtube.com/@plotwise-th" target="_blank" rel="noopener" class="contact-link">
+            <span aria-hidden="true">▶</span> YouTube — @BusinessMindset
+          </a>
+          <a href="mailto:hello@businessmindset.com" class="contact-link">
+            <span aria-hidden="true">✉</span> hello@businessmindset.com
+          </a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-group">
+          <label class="form-label" for="cName">Your Name</label>
+          <input type="text" id="cName" class="form-input" placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cEmail">Email Address</label>
+          <input type="email" id="cEmail" class="form-input" placeholder="john@email.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cMsg">Message</label>
+          <textarea id="cMsg" class="form-textarea" placeholder="What's on your mind?"></textarea>
+        </div>
+        <button id="contactBtn" class="btn-primary" style="width:100%">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><span>Business</span> Mindset</a>
+        <p>Finance & wealth wisdom for people serious about building a better financial future.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Topics</h4>
+        <ul>
+          <li><a href="#articles">Investing</a></li>
+          <li><a href="#articles">Passive Income</a></li>
+          <li><a href="#articles">Mindset</a></li>
+          <li><a href="#articles">Stocks</a></li>
+          <li><a href="#articles">Business</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://youtube.com/@plotwise-th" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span>Business Mindset</span>. All rights reserved.</span>
+      <span>Built for the wealth-minded.</span>
+    </div>
+  </footer>
+
+  <!-- READ ARTICLE MODAL -->
+  <div class="modal-overlay" id="readModal" role="dialog" aria-modal="true" aria-label="Article">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-header-label">Reading Article</span>
+        <button class="modal-close" id="closeReadModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="readModalContent"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- SCRIPTS — order matters -->
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
